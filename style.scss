@@ -1,0 +1,38 @@
+// seletores: propriedades: valores
+
+// * = seletor global
+// tag = todos os elementos dessa tag
+// .class = se for repetir uma estilização 
+// #id = se for algo unico usamos esse
+
+
+//selecionando de forma global
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+//selecionando por tag
+header {
+    background-color: red;
+    height: 50px;
+    text-align: center;
+}
+
+
+img {
+    width: 300px;
+}
+
+//selecionando por class
+.card{
+    background-color: rgba(40, 42, 42, 0.228);
+}
+
+//selecionando por id
+#btn2 {
+    background-color: rgb(123, 124, 124);
+    width: 100px;
+    height: 40px;
+}

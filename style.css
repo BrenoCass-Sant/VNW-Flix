@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: red;
+  height: 50px;
+  text-align: center;
+}
+
+img {
+  width: 300px;
+}
+
+.card {
+  background-color: rgba(40, 42, 42, 0.228);
+}
+
+#btn2 {
+  background-color: rgb(123, 124, 124);
+  width: 100px;
+  height: 40px;
+}/*# sourceMappingURL=style.css.map */

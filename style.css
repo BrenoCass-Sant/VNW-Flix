@@ -10,16 +10,15 @@ body {
 
 header {
   background-color: #800e13;
-  height: 17vh;
+  height: 16vh;
   font-size: x-large;
   font-family: Lexend Mega;
   box-shadow: 0px 0px 5px 2.5px rgb(0, 0, 0);
-  align-items: center;
 }
 header h1 {
   text-align: center;
   padding: 4.5vh;
-  padding-bottom: 1.5vh;
+  padding-bottom: 1vh;
 }
 header a {
   text-decoration: none;
@@ -38,11 +37,10 @@ header ul {
 }
 
 main {
-  display: flex;
   flex-direction: row;
   justify-content: center;
   margin: 17vh;
-  margin-top: 5vh;
+  margin-top: 4vh;
 }
 main section {
   display: flex;
@@ -58,6 +56,7 @@ main div:hover {
 }
 main img {
   width: 40vh;
+  height: 31.7vw;
   align-items: center;
   transition: all 0.3s ease;
 }
@@ -67,7 +66,7 @@ main img:hover {
 main .titulo-filme {
   text-align: center;
   margin: 1.5vh;
-  font-family: Lexend;
+  font-family: "Lexend", sans-serif;
   font-weight: 600;
   color: rgb(197, 197, 197);
 }
@@ -86,6 +85,73 @@ main button:hover {
   box-shadow: 0px 0px 10px 5px rgb(0, 0, 0);
   background-color: rgb(177, 7, 7);
   cursor: pointer;
+}
+
+.h2-sobre-nos {
+  color: rgb(180, 33, 33);
+  font-family: "lexend mega", sans-serif;
+  padding: 2vh;
+}
+
+.p-sobre-nos {
+  color: rgb(197, 197, 197);
+  font-family: "lexend mega", sans-serif;
+}
+
+.strong-sobre-nos {
+  color: rgb(196, 19, 19);
+  font-family: "lexend mega", sans-serif;
+  margin-bottom: 2vh;
+}
+
+.planos {
+  color: rgb(197, 197, 197);
+  font-family: "lexend mega", sans-serif;
+}
+
+.h2-escolha-plano {
+  margin-top: 5vh;
+  padding: 2vh;
+  color: rgb(192, 33, 33);
+}
+
+.div-plano {
+  height: 40vh;
+  width: 20vw;
+  background-color: #38040e;
+  border-radius: 2vh;
+  justify-content: center;
+  margin-top: 8vh;
+}
+.div-plano:hover {
+  margin-top: 6vh;
+  box-shadow: 0px 0px 15px 10px #b1a7a6;
+}
+.div-plano .header-plano {
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-right-radius: 2vh;
+  border-top-left-radius: 2vh;
+  box-shadow: none;
+}
+.div-plano .h3-tipo-plano {
+  color: #160501;
+  font-family: "lexend zetta", sans-serif;
+}
+.div-plano .h4-valor-plano {
+  color: #dc940f;
+  font-size: larger;
+  padding-top: 3vh;
+}
+.div-plano .lista-plano {
+  list-style: none;
+  padding: 1vh;
+}
+.div-plano .lista-plano .item-lista-plano {
+  padding: 1vh;
+  padding-top: 2vh;
 }
 
 footer {
